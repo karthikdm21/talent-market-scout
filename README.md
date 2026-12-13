@@ -11,7 +11,7 @@ py -3.12 -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 .\.venv\Scripts\python.exe -m pytest -q
 .\.venv\Scripts\python.exe -m scout "Data Analyst, Bangalore" --offline --output out/clear
-.\.venv\Scripts\python.exe -m scout "Engineer, Texas" --offline --output out/clarified
+.\.venv\Scripts\python.exe -m scout "Engineer, pune" --offline --output out/clarified
 ```
 
 At the second command's pause, enter: `Software engineer in Austin, Texas`.
