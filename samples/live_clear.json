@@ -1,0 +1,581 @@
+{
+  "summary": "The search found 47 relevant unique postings for Data Analyst in Bangalore. 5 reported explicit pay ranges; the findings describe the sample, not the whole market.",
+  "insights": [
+    {
+      "finding": "47 relevant unique postings in the collected sample; not a market-wide total.",
+      "confidence": "High",
+      "postings": 47,
+      "evidence_ids": [
+        "in:5969568911",
+        "in:5983734064",
+        "in:5989783492",
+        "in:5987239980",
+        "in:5972370915",
+        "in:5982300432",
+        "in:5964774530",
+        "in:6000805227",
+        "in:6002220974",
+        "in:6001461608",
+        "in:6002218969",
+        "in:5972408749",
+        "in:5979238099",
+        "in:5995666089",
+        "in:6000804540",
+        "in:5996767200",
+        "in:5987233012",
+        "in:5988869393",
+        "in:5996252513",
+        "in:5997996462",
+        "in:5991319463",
+        "in:5986177203",
+        "in:5970531286",
+        "in:5994548741",
+        "in:5973111570",
+        "in:5990723811",
+        "in:5987462482",
+        "in:5964494066",
+        "in:5983333533",
+        "in:6000805333",
+        "in:5975254354",
+        "in:5964782207",
+        "in:5988869388",
+        "in:5993508417",
+        "in:6001429083",
+        "in:5967974292",
+        "in:5996926719",
+        "in:5993596793",
+        "in:5987835937",
+        "in:5986479610",
+        "in:5989786317",
+        "in:5993356835",
+        "in:5996255177",
+        "in:5988271203",
+        "in:5984919007",
+        "in:5985833675",
+        "in:5965395340"
+      ]
+    },
+    {
+      "finding": "45 were posted in the last 30 days (45 with usable dates).",
+      "confidence": "High",
+      "postings": 45,
+      "evidence_ids": [
+        "in:5969568911",
+        "in:5983734064",
+        "in:5989783492",
+        "in:5987239980",
+        "in:5972370915",
+        "in:5982300432",
+        "in:5964774530",
+        "in:6000805227",
+        "in:6001461608",
+        "in:5972408749",
+        "in:5979238099",
+        "in:5995666089",
+        "in:6000804540",
+        "in:5996767200",
+        "in:5987233012",
+        "in:5988869393",
+        "in:5996252513",
+        "in:5997996462",
+        "in:5991319463",
+        "in:5986177203",
+        "in:5970531286",
+        "in:5994548741",
+        "in:5973111570",
+        "in:5990723811",
+        "in:5987462482",
+        "in:5964494066",
+        "in:5983333533",
+        "in:6000805333",
+        "in:5975254354",
+        "in:5964782207",
+        "in:5988869388",
+        "in:5993508417",
+        "in:6001429083",
+        "in:5967974292",
+        "in:5996926719",
+        "in:5993596793",
+        "in:5987835937",
+        "in:5986479610",
+        "in:5989786317",
+        "in:5993356835",
+        "in:5996255177",
+        "in:5988271203",
+        "in:5984919007",
+        "in:5985833675",
+        "in:5965395340"
+      ]
+    },
+    {
+      "finding": "Eurofins GSC IT DC: 3 postings.",
+      "confidence": "Low",
+      "postings": 3,
+      "evidence_ids": [
+        "in:5969568911",
+        "in:5988869393",
+        "in:5988869388"
+      ]
+    },
+    {
+      "finding": "Cisco: 2 postings.",
+      "confidence": "Low",
+      "postings": 2,
+      "evidence_ids": [
+        "in:6001461608",
+        "in:6002218969"
+      ]
+    },
+    {
+      "finding": "Euromonitor: 2 postings.",
+      "confidence": "Low",
+      "postings": 2,
+      "evidence_ids": [
+        "in:5986177203",
+        "in:5993356835"
+      ]
+    },
+    {
+      "finding": "Smiths Detection: 2 postings.",
+      "confidence": "Low",
+      "postings": 2,
+      "evidence_ids": [
+        "in:5983734064",
+        "in:5996767200"
+      ]
+    },
+    {
+      "finding": "Target: 2 postings.",
+      "confidence": "Low",
+      "postings": 2,
+      "evidence_ids": [
+        "in:6002220974",
+        "in:5987462482"
+      ]
+    },
+    {
+      "finding": "business intelligence: requested in 7 postings.",
+      "confidence": "Low",
+      "postings": 7,
+      "evidence_ids": [
+        "in:5982300432",
+        "in:5988869393",
+        "in:5988869388",
+        "in:5986479610",
+        "in:5989786317",
+        "in:5996255177",
+        "in:5988271203"
+      ]
+    },
+    {
+      "finding": "data quality: requested in 7 postings.",
+      "confidence": "Low",
+      "postings": 7,
+      "evidence_ids": [
+        "in:5972408749",
+        "in:5993596793",
+        "in:5987835937",
+        "in:5989786317",
+        "in:5996255177",
+        "in:5988271203",
+        "in:5984919007"
+      ]
+    },
+    {
+      "finding": "analytics: requested in 6 postings.",
+      "confidence": "Low",
+      "postings": 6,
+      "evidence_ids": [
+        "in:5996767200",
+        "in:5996926719",
+        "in:5987835937",
+        "in:5989786317",
+        "in:5996255177",
+        "in:5988271203"
+      ]
+    },
+    {
+      "finding": "reporting: requested in 6 postings.",
+      "confidence": "Low",
+      "postings": 6,
+      "evidence_ids": [
+        "in:5972370915",
+        "in:5996926719",
+        "in:5987835937",
+        "in:5986479610",
+        "in:5993356835",
+        "in:5984919007"
+      ]
+    },
+    {
+      "finding": "sql: requested in 6 postings.",
+      "confidence": "Low",
+      "postings": 6,
+      "evidence_ids": [
+        "in:5983734064",
+        "in:6000805227",
+        "in:5996767200",
+        "in:5993596793",
+        "in:5993356835",
+        "in:5984919007"
+      ]
+    },
+    {
+      "finding": "5/47 postings disclosed an explicit pay range.",
+      "confidence": "Low",
+      "postings": 5,
+      "evidence_ids": [
+        "in:5987233012",
+        "in:5997996462",
+        "in:5964494066",
+        "in:5967974292",
+        "in:5993596793"
+      ]
+    },
+    {
+      "finding": "Median pay midpoint: 1,450,000 INR/year.",
+      "confidence": "Low",
+      "postings": 5,
+      "evidence_ids": [
+        "in:5987233012",
+        "in:5997996462",
+        "in:5964494066",
+        "in:5967974292",
+        "in:5993596793"
+      ]
+    },
+    {
+      "finding": "Middle 50% of annual pay midpoints: 1,100,000–1,600,000 INR.",
+      "confidence": "Low",
+      "postings": 5,
+      "evidence_ids": [
+        "in:5987233012",
+        "in:5997996462",
+        "in:5964494066",
+        "in:5967974292",
+        "in:5993596793"
+      ]
+    }
+  ],
+  "recommendations": {
+    "title": "Data Analyst",
+    "salary_band_annual": null,
+    "currency": "INR",
+    "lead_skills": [
+      "business intelligence",
+      "data quality",
+      "analytics",
+      "reporting",
+      "sql"
+    ],
+    "salary_note": "No suggested band without 10 comparable postings."
+  },
+  "hiring_outlook": "Competitive",
+  "outlook_reason": "Several employers appear in the sample; applicant supply was not observed.",
+  "run_notes": {
+    "questions_and_answers": [],
+    "postings_analysed": 47,
+    "postings_classified": 50,
+    "calls": [
+      {
+        "title": "Data Analyst",
+        "page": 1,
+        "days": 30,
+        "location": "Bangalore",
+        "country": "in",
+        "returned": 50
+      }
+    ],
+    "assumptions_and_limits": [
+      "Groq analysis uses up to 1,400 characters of each job description to limit prompt size.",
+      "Counts cover collected listings only. Employer names are merged by case; some cross-posts may remain.",
+      "Pay uses range midpoints; predicted/missing ranges are excluded. Hourly annualization assumes 2,080 hours.",
+      "Hiring outlook is a directional demand signal, not a measured supply estimate."
+    ],
+    "mode": "live"
+  },
+  "sources": [
+    {
+      "id": "in:5969568911",
+      "title": "Data Analyst",
+      "employer": "Eurofins GSC IT DC",
+      "url": "https://www.adzuna.in/details/5969568911?utm_medium=api&utm_source=bd597942"
+    },
+    {
+      "id": "in:5983734064",
+      "title": "Data Analyst",
+      "employer": "Smiths Detection",
+      "url": "https://www.adzuna.in/details/5983734064?utm_medium=api&utm_source=bd597942"
+    },
+    {
+      "id": "in:5989783492",
+      "title": "Data Analyst",
+      "employer": "India’s first online school",
+      "url": "https://www.adzuna.in/details/5989783492?utm_medium=api&utm_source=bd597942"
+    },
+    {
+      "id": "in:5987239980",
+      "title": "Data Analyst",
+      "employer": "ascendion",
+      "url": "https://www.adzuna.in/details/5987239980?utm_medium=api&utm_source=bd597942"
+    },
+    {
+      "id": "in:5972370915",
+      "title": "Data Analyst",
+      "employer": "Gururo",
+      "url": "https://www.adzuna.in/details/5972370915?utm_medium=api&utm_source=bd597942"
+    },
+    {
+      "id": "in:5982300432",
+      "title": "Data Analyst",
+      "employer": "IBM",
+      "url": "https://www.adzuna.in/details/5982300432?utm_medium=api&utm_source=bd597942"
+    },
+    {
+      "id": "in:5964774530",
+      "title": "Data Analyst",
+      "employer": "Fam",
+      "url": "https://www.adzuna.in/details/5964774530?utm_medium=api&utm_source=bd597942"
+    },
+    {
+      "id": "in:6000805227",
+      "title": "Data Analyst",
+      "employer": "Kyndryl",
+      "url": "https://www.adzuna.in/details/6000805227?utm_medium=api&utm_source=bd597942"
+    },
+    {
+      "id": "in:6002220974",
+      "title": "Data Analyst",
+      "employer": "Target",
+      "url": "https://www.adzuna.in/details/6002220974?utm_medium=api&utm_source=bd597942"
+    },
+    {
+      "id": "in:6001461608",
+      "title": "Data Analyst",
+      "employer": "Cisco",
+      "url": "https://www.adzuna.in/details/6001461608?utm_medium=api&utm_source=bd597942"
+    },
+    {
+      "id": "in:6002218969",
+      "title": "Data Analyst",
+      "employer": "Cisco",
+      "url": "https://www.adzuna.in/details/6002218969?utm_medium=api&utm_source=bd597942"
+    },
+    {
+      "id": "in:5972408749",
+      "title": "Data Analyst",
+      "employer": "Aditi Tech Consulting Private Limited",
+      "url": "https://www.adzuna.in/details/5972408749?utm_medium=api&utm_source=bd597942"
+    },
+    {
+      "id": "in:5979238099",
+      "title": "Data Analyst",
+      "employer": "Zimmer Biomet",
+      "url": "https://www.adzuna.in/details/5979238099?utm_medium=api&utm_source=bd597942"
+    },
+    {
+      "id": "in:5995666089",
+      "title": "Data Analyst",
+      "employer": "Danaher Corporation",
+      "url": "https://www.adzuna.in/details/5995666089?utm_medium=api&utm_source=bd597942"
+    },
+    {
+      "id": "in:6000804540",
+      "title": "Data Analyst",
+      "employer": "Insight Global",
+      "url": "https://www.adzuna.in/details/6000804540?utm_medium=api&utm_source=bd597942"
+    },
+    {
+      "id": "in:5996767200",
+      "title": "Senior Data Analyst",
+      "employer": "Smiths Detection",
+      "url": "https://www.adzuna.in/details/5996767200?utm_medium=api&utm_source=bd597942"
+    },
+    {
+      "id": "in:5987233012",
+      "title": "Sr. Data Analyst",
+      "employer": "Time Hack Consulting",
+      "url": "https://www.adzuna.in/details/5987233012?utm_medium=api&utm_source=bd597942"
+    },
+    {
+      "id": "in:5988869393",
+      "title": "Senior Data Analyst",
+      "employer": "Eurofins GSC IT DC",
+      "url": "https://www.adzuna.in/details/5988869393?utm_medium=api&utm_source=bd597942"
+    },
+    {
+      "id": "in:5996252513",
+      "title": "Data Analyst II",
+      "employer": "MiQ",
+      "url": "https://www.adzuna.in/details/5996252513?utm_medium=api&utm_source=bd597942"
+    },
+    {
+      "id": "in:5997996462",
+      "title": "Senior Data Analyst",
+      "employer": "Scripbox",
+      "url": "https://www.adzuna.in/details/5997996462?utm_medium=api&utm_source=bd597942"
+    },
+    {
+      "id": "in:5991319463",
+      "title": "Data Analyst- Finance",
+      "employer": "Paytm",
+      "url": "https://www.adzuna.in/details/5991319463?utm_medium=api&utm_source=bd597942"
+    },
+    {
+      "id": "in:5986177203",
+      "title": "(Senior) Data Analyst",
+      "employer": "Euromonitor",
+      "url": "https://www.adzuna.in/details/5986177203?utm_medium=api&utm_source=bd597942"
+    },
+    {
+      "id": "in:5970531286",
+      "title": "Senior Data Analyst",
+      "employer": "Noora Health",
+      "url": "https://www.adzuna.in/details/5970531286?utm_medium=api&utm_source=bd597942"
+    },
+    {
+      "id": "in:5994548741",
+      "title": "Senior Data Analyst",
+      "employer": "7-Eleven Global Solution Center – India",
+      "url": "https://www.adzuna.in/details/5994548741?utm_medium=api&utm_source=bd597942"
+    },
+    {
+      "id": "in:5973111570",
+      "title": "AI Data Analyst",
+      "employer": "Rockwell Automation",
+      "url": "https://www.adzuna.in/details/5973111570?utm_medium=api&utm_source=bd597942"
+    },
+    {
+      "id": "in:5990723811",
+      "title": "Senior Data Analyst",
+      "employer": "Epsilon",
+      "url": "https://www.adzuna.in/details/5990723811?utm_medium=api&utm_source=bd597942"
+    },
+    {
+      "id": "in:5987462482",
+      "title": "Senior Data Analyst",
+      "employer": "Target",
+      "url": "https://www.adzuna.in/details/5987462482?utm_medium=api&utm_source=bd597942"
+    },
+    {
+      "id": "in:5964494066",
+      "title": "Clinical Data Analyst",
+      "employer": "HyrHub",
+      "url": "https://www.adzuna.in/details/5964494066?utm_medium=api&utm_source=bd597942"
+    },
+    {
+      "id": "in:5983333533",
+      "title": "DATA ANALYST L3",
+      "employer": "Wipro",
+      "url": "https://www.adzuna.in/details/5983333533?utm_medium=api&utm_source=bd597942"
+    },
+    {
+      "id": "in:6000805333",
+      "title": "Clinical Data Analyst II",
+      "employer": "Labcorp",
+      "url": "https://www.adzuna.in/details/6000805333?utm_medium=api&utm_source=bd597942"
+    },
+    {
+      "id": "in:5975254354",
+      "title": "Blockchain Reference Data Analyst",
+      "employer": "Lukka",
+      "url": "https://www.adzuna.in/details/5975254354?utm_medium=api&utm_source=bd597942"
+    },
+    {
+      "id": "in:5964782207",
+      "title": "Finance and Strategy Data Analyst",
+      "employer": "Stripe",
+      "url": "https://www.adzuna.in/details/5964782207?utm_medium=api&utm_source=bd597942"
+    },
+    {
+      "id": "in:5988869388",
+      "title": "BI/Data Analyst - Power Platform",
+      "employer": "Eurofins GSC IT DC",
+      "url": "https://www.adzuna.in/details/5988869388?utm_medium=api&utm_source=bd597942"
+    },
+    {
+      "id": "in:5993508417",
+      "title": "Data Analyst-IDI-CSR COE",
+      "employer": "Sattva Consulting",
+      "url": "https://www.adzuna.in/details/5993508417?utm_medium=api&utm_source=bd597942"
+    },
+    {
+      "id": "in:6001429083",
+      "title": "Senior Analyst/Associate - Data Analyst",
+      "employer": "Future Standard",
+      "url": "https://www.adzuna.in/details/6001429083?utm_medium=api&utm_source=bd597942"
+    },
+    {
+      "id": "in:5967974292",
+      "title": "Business Analyst Data Analyst JobID JC0015828",
+      "employer": "WLEN WorldJobs LLP",
+      "url": "https://www.adzuna.in/details/5967974292?utm_medium=api&utm_source=bd597942"
+    },
+    {
+      "id": "in:5996926719",
+      "title": "Lead, Digital Governance and IT Data Analyst",
+      "employer": "Schneider Electric",
+      "url": "https://www.adzuna.in/details/5996926719?utm_medium=api&utm_source=bd597942"
+    },
+    {
+      "id": "in:5993596793",
+      "title": "Data Operation Analyst",
+      "employer": "Acme Services Private Limited",
+      "url": "https://www.adzuna.in/details/5993596793?utm_medium=api&utm_source=bd597942"
+    },
+    {
+      "id": "in:5987835937",
+      "title": "Data Management Analyst",
+      "employer": "Weekday AI",
+      "url": "https://www.adzuna.in/details/5987835937?utm_medium=api&utm_source=bd597942"
+    },
+    {
+      "id": "in:5986479610",
+      "title": "Data Visualization - Analyst",
+      "employer": "JPMorganChase",
+      "url": "https://www.adzuna.in/details/5986479610?utm_medium=api&utm_source=bd597942"
+    },
+    {
+      "id": "in:5989786317",
+      "title": "Data Management Analyst",
+      "employer": "Weekday",
+      "url": "https://www.adzuna.in/details/5989786317?utm_medium=api&utm_source=bd597942"
+    },
+    {
+      "id": "in:5993356835",
+      "title": "Senior Data Analyst, Ingredients (6 Months Fixed Contract)",
+      "employer": "Euromonitor",
+      "url": "https://www.adzuna.in/details/5993356835?utm_medium=api&utm_source=bd597942"
+    },
+    {
+      "id": "in:5996255177",
+      "title": "Salesforce Data & Reporting Analyst",
+      "employer": "Cushman & Wakefield",
+      "url": "https://www.adzuna.in/details/5996255177?utm_medium=api&utm_source=bd597942"
+    },
+    {
+      "id": "in:5988271203",
+      "title": "Senior Data Governance Analyst",
+      "employer": "Finastra Technology",
+      "url": "https://www.adzuna.in/details/5988271203?utm_medium=api&utm_source=bd597942"
+    },
+    {
+      "id": "in:5984919007",
+      "title": "Product Development Data Analyst and Client Reporting Specialist, Assistant Vice President",
+      "employer": "State Street",
+      "url": "https://www.adzuna.in/details/5984919007?utm_medium=api&utm_source=bd597942"
+    },
+    {
+      "id": "in:5985833675",
+      "title": "Data Science Analyst - Cigna Healthcare",
+      "employer": "The Cigna Group",
+      "url": "https://www.adzuna.in/details/5985833675?utm_medium=api&utm_source=bd597942"
+    },
+    {
+      "id": "in:5965395340",
+      "title": "Sr. Data Research Analyst II",
+      "employer": "RELX INC",
+      "url": "https://www.adzuna.in/details/5965395340?utm_medium=api&utm_source=bd597942"
+    }
+  ]
+}

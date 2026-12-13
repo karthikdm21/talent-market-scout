@@ -1,0 +1,316 @@
+{
+  "summary": "The search found 15 relevant unique postings for AI engineer in Mumbai. 1 reported explicit pay ranges; the findings describe the sample, not the whole market.",
+  "insights": [
+    {
+      "finding": "15 relevant unique postings in the collected sample; not a market-wide total.",
+      "confidence": "Medium",
+      "postings": 15,
+      "evidence_ids": [
+        "in:5992085908",
+        "in:6001447985",
+        "in:5982515096",
+        "in:5994548603",
+        "in:5982300438",
+        "in:6002220089",
+        "in:5982515097",
+        "in:5983334054",
+        "in:5995665912",
+        "in:6000805293",
+        "in:5995665835",
+        "in:5995665836",
+        "in:5991126514",
+        "in:5993599056",
+        "in:5993599057"
+      ]
+    },
+    {
+      "finding": "14 were posted in the last 30 days (14 with usable dates).",
+      "confidence": "Medium",
+      "postings": 14,
+      "evidence_ids": [
+        "in:5992085908",
+        "in:6001447985",
+        "in:5982515096",
+        "in:5994548603",
+        "in:5982300438",
+        "in:5982515097",
+        "in:5983334054",
+        "in:5995665912",
+        "in:6000805293",
+        "in:5995665835",
+        "in:5995665836",
+        "in:5991126514",
+        "in:5993599056",
+        "in:5993599057"
+      ]
+    },
+    {
+      "finding": "Cognizant: 3 postings.",
+      "confidence": "Low",
+      "postings": 3,
+      "evidence_ids": [
+        "in:5995665912",
+        "in:5995665835",
+        "in:5995665836"
+      ]
+    },
+    {
+      "finding": "Koantek: 2 postings.",
+      "confidence": "Low",
+      "postings": 2,
+      "evidence_ids": [
+        "in:5993599056",
+        "in:5993599057"
+      ]
+    },
+    {
+      "finding": "Kyndryl: 2 postings.",
+      "confidence": "Low",
+      "postings": 2,
+      "evidence_ids": [
+        "in:6002220089",
+        "in:6000805293"
+      ]
+    },
+    {
+      "finding": "Mercor: 2 postings.",
+      "confidence": "Low",
+      "postings": 2,
+      "evidence_ids": [
+        "in:5982515096",
+        "in:5982515097"
+      ]
+    },
+    {
+      "finding": "Baker Hughes: 1 postings.",
+      "confidence": "Low",
+      "postings": 1,
+      "evidence_ids": [
+        "in:5992085908"
+      ]
+    },
+    {
+      "finding": "python: requested in 4 postings.",
+      "confidence": "Low",
+      "postings": 4,
+      "evidence_ids": [
+        "in:5982300438",
+        "in:5991126514",
+        "in:5993599056",
+        "in:5993599057"
+      ]
+    },
+    {
+      "finding": "databricks: requested in 3 postings.",
+      "confidence": "Low",
+      "postings": 3,
+      "evidence_ids": [
+        "in:6001447985",
+        "in:5993599056",
+        "in:5993599057"
+      ]
+    },
+    {
+      "finding": "flowsource: requested in 2 postings.",
+      "confidence": "Low",
+      "postings": 2,
+      "evidence_ids": [
+        "in:5995665835",
+        "in:5995665836"
+      ]
+    },
+    {
+      "finding": "genai: requested in 2 postings.",
+      "confidence": "Low",
+      "postings": 2,
+      "evidence_ids": [
+        "in:5993599056",
+        "in:5993599057"
+      ]
+    },
+    {
+      "finding": "machine learning: requested in 2 postings.",
+      "confidence": "Low",
+      "postings": 2,
+      "evidence_ids": [
+        "in:6001447985",
+        "in:5983334054"
+      ]
+    },
+    {
+      "finding": "1/15 postings disclosed an explicit pay range.",
+      "confidence": "Low",
+      "postings": 1,
+      "evidence_ids": [
+        "in:5991126514"
+      ]
+    },
+    {
+      "finding": "Median pay midpoint: 1,275,000 INR/year.",
+      "confidence": "Low",
+      "postings": 1,
+      "evidence_ids": [
+        "in:5991126514"
+      ]
+    }
+  ],
+  "recommendations": {
+    "title": "AI engineer",
+    "salary_band_annual": null,
+    "currency": "INR",
+    "lead_skills": [
+      "python",
+      "databricks",
+      "flowsource",
+      "genai",
+      "machine learning"
+    ],
+    "salary_note": "No suggested band without 10 comparable postings."
+  },
+  "hiring_outlook": "Competitive",
+  "outlook_reason": "Several employers appear in the sample; applicant supply was not observed.",
+  "run_notes": {
+    "questions_and_answers": [
+      {
+        "questions": [
+          "What specific role should I search for (for example, software engineer or data analyst)?"
+        ],
+        "answer": "AI engineer"
+      }
+    ],
+    "postings_analysed": 15,
+    "postings_classified": 18,
+    "calls": [
+      {
+        "title": "AI engineer",
+        "page": 1,
+        "days": 14,
+        "location": "Mumbai",
+        "country": "in",
+        "returned": 50
+      }
+    ],
+    "assumptions_and_limits": [
+      "Groq analysis uses up to 1,400 characters of each job description to limit prompt size.",
+      "Analysis skipped 6 postings (OpenAIRateLimitError: rate_limit_exceeded).",
+      "Analysis skipped 6 postings (OpenAIRateLimitError: rate_limit_exceeded).",
+      "Analysis skipped 6 postings (OpenAIRateLimitError: rate_limit_exceeded).",
+      "Analysis skipped 6 postings (OpenAIRateLimitError: rate_limit_exceeded).",
+      "Analysis skipped 6 postings (OpenAIRateLimitError: rate_limit_exceeded).",
+      "Analysis skipped 1 postings (OpenAIRateLimitError: rate_limit_exceeded).",
+      "Search model/tool routing failed; only successful calls are counted.",
+      "The model did not produce a valid search call in this round.",
+      "Analysis skipped 6 postings (OpenAIRateLimitError: rate_limit_exceeded).",
+      "Analysis skipped 6 postings (OpenAIRateLimitError: rate_limit_exceeded).",
+      "Analysis skipped 6 postings (OpenAIRateLimitError: rate_limit_exceeded).",
+      "Analysis skipped 6 postings (OpenAIRateLimitError: rate_limit_exceeded).",
+      "Analysis skipped 6 postings (OpenAIRateLimitError: rate_limit_exceeded).",
+      "Analysis skipped 1 postings (OpenAIRateLimitError: rate_limit_exceeded).",
+      "Search model/tool routing failed; only successful calls are counted.",
+      "The model did not produce a valid search call in this round.",
+      "Analysis skipped 6 postings (OpenAIRateLimitError: rate_limit_exceeded).",
+      "Analysis skipped 6 postings (OpenAIRateLimitError: rate_limit_exceeded).",
+      "Analysis skipped 6 postings (OpenAIRateLimitError: rate_limit_exceeded).",
+      "Analysis skipped 6 postings (OpenAIRateLimitError: rate_limit_exceeded).",
+      "Analysis skipped 6 postings (OpenAIRateLimitError: rate_limit_exceeded).",
+      "Analysis skipped 1 postings (OpenAIRateLimitError: rate_limit_exceeded).",
+      "Counts cover collected listings only. Employer names are merged by case; some cross-posts may remain.",
+      "Pay uses range midpoints; predicted/missing ranges are excluded. Hourly annualization assumes 2,080 hours.",
+      "Hiring outlook is a directional demand signal, not a measured supply estimate.",
+      "Thin sample: treat results as directional."
+    ],
+    "mode": "live"
+  },
+  "sources": [
+    {
+      "id": "in:5992085908",
+      "title": "Lead AI Engineer",
+      "employer": "Baker Hughes",
+      "url": "https://www.adzuna.in/details/5992085908?utm_medium=api&utm_source=bd597942"
+    },
+    {
+      "id": "in:6001447985",
+      "title": "Evergreen - AI Engineer, AI FDE",
+      "employer": "Databricks",
+      "url": "https://www.adzuna.in/details/6001447985?utm_medium=api&utm_source=bd597942"
+    },
+    {
+      "id": "in:5982515096",
+      "title": "Cybersecurity Engineer - AI Specialist",
+      "employer": "Mercor",
+      "url": "https://www.adzuna.in/details/5982515096?utm_medium=api&utm_source=bd597942"
+    },
+    {
+      "id": "in:5994548603",
+      "title": "Full Stack Engineer - AI",
+      "employer": "Weekday AI",
+      "url": "https://www.adzuna.in/details/5994548603?utm_medium=api&utm_source=bd597942"
+    },
+    {
+      "id": "in:5982300438",
+      "title": "GTM ENGINEER AI SOLUTIONS",
+      "employer": "LTM",
+      "url": "https://www.adzuna.in/details/5982300438?utm_medium=api&utm_source=bd597942"
+    },
+    {
+      "id": "in:6002220089",
+      "title": "Forward Deployed Engineer - AI",
+      "employer": "Kyndryl",
+      "url": "https://www.adzuna.in/details/6002220089?utm_medium=api&utm_source=bd597942"
+    },
+    {
+      "id": "in:5982515097",
+      "title": "Chip Design Engineer - AI Focus",
+      "employer": "Mercor",
+      "url": "https://www.adzuna.in/details/5982515097?utm_medium=api&utm_source=bd597942"
+    },
+    {
+      "id": "in:5983334054",
+      "title": "Senior ML Engineer - AI Labs",
+      "employer": "IDFC FIRST Bank",
+      "url": "https://www.adzuna.in/details/5983334054?utm_medium=api&utm_source=bd597942"
+    },
+    {
+      "id": "in:5995665912",
+      "title": "AI Platform Adoption Engineer - Run",
+      "employer": "Cognizant",
+      "url": "https://www.adzuna.in/details/5995665912?utm_medium=api&utm_source=bd597942"
+    },
+    {
+      "id": "in:6000805293",
+      "title": "Principal Forward Deployed Engineer - AI",
+      "employer": "Kyndryl",
+      "url": "https://www.adzuna.in/details/6000805293?utm_medium=api&utm_source=bd597942"
+    },
+    {
+      "id": "in:5995665835",
+      "title": "AI Platform Adoption Engineer Build (Architect)",
+      "employer": "Cognizant",
+      "url": "https://www.adzuna.in/details/5995665835?utm_medium=api&utm_source=bd597942"
+    },
+    {
+      "id": "in:5995665836",
+      "title": "AI Platform Customization Engineer - Run (Architect)",
+      "employer": "Cognizant",
+      "url": "https://www.adzuna.in/details/5995665836?utm_medium=api&utm_source=bd597942"
+    },
+    {
+      "id": "in:5991126514",
+      "title": "AGENTIC AI",
+      "employer": "Mobillor",
+      "url": "https://www.adzuna.in/details/5991126514?utm_medium=api&utm_source=bd597942"
+    },
+    {
+      "id": "in:5993599056",
+      "title": "Data Scientist",
+      "employer": "Koantek",
+      "url": "https://www.adzuna.in/details/5993599056?utm_medium=api&utm_source=bd597942"
+    },
+    {
+      "id": "in:5993599057",
+      "title": "Senior Data Scientist",
+      "employer": "Koantek",
+      "url": "https://www.adzuna.in/details/5993599057?utm_medium=api&utm_source=bd597942"
+    }
+  ]
+}
