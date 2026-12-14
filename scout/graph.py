@@ -89,7 +89,20 @@ def compose(s):
                             "postings_classified":s.get("classified",0), "calls":s.get("calls", []), "assumptions_and_limits":notes},
                  sources=[{"id":p.id,"title":p.title,"employer":p.employer,"url":p.url} for p in found]).model_dump()
 
-def build_graph(model, jobs, checkpointer=None):
+class ModelAccessUnavailable(RuntimeError):
+    """The configured model rejected access or has no remaining credit."""
+
+
+def build_graph(model, jobs, checkpointer=None, *, strict_model_access=False):
+    def require_model_access(err):
+        if strict_model_access and (
+            getattr(err, "status_code", None) in {401, 403}
+            or getattr(err, "code", None) in {
+                "invalid_api_key", "expired_api_key", "credit_balance_exhausted",
+                "insufficient_quota", "model_not_found",
+            }
+        ):
+            raise ModelAccessUnavailable("The configured model is unavailable.") from None
     use_groq = str(getattr(model,"model_name","")).startswith("openai/gpt-oss-")
 
     def failure_label(err):
@@ -183,7 +196,8 @@ def build_graph(model, jobs, checkpointer=None):
 
     def intake(s):
         try: return {"intake":assess(s["request"], [])}
-        except Exception:
+        except Exception as err:
+            require_model_access(err)
             return {"intake": Intake(questions=["What specific role, city or region, and country should I use?"]).model_dump(),
                     "notes":["Initial intake model response was unavailable."]}
 
@@ -192,7 +206,8 @@ def build_graph(model, jobs, checkpointer=None):
         answer = interrupt({"questions": questions})
         history = s.get("turns", []) + [{"questions": questions, "answer":str(answer)[:1500]}]
         try: result = assess(s["request"], history)
-        except Exception:
+        except Exception as err:
+            require_model_access(err)
             result = {**s["intake"], "questions":["Please specify the role, city or region, and country."]}
         return {"turns":history,"intake":result}
 
@@ -206,7 +221,8 @@ def build_graph(model, jobs, checkpointer=None):
             p = model.with_structured_output(Plan).invoke([
                 ("system","Suggest up to four tightly related job titles and a recent day window. First title should be the user's exact role. Never change geography or seniority."),
                 ("human",json.dumps(s["intake"]))])
-        except Exception:
+        except Exception as err:
+            require_model_access(err)
             p = Plan(titles=[s["intake"]["role"]])
         return {"plan":p.model_dump(),"attempt":0}
 
@@ -245,7 +261,8 @@ def build_graph(model, jobs, checkpointer=None):
             for call in response.tool_calls[:2]:
                 if call["name"] == search_jobs.name:
                     search_jobs.invoke(call["args"])
-        except Exception:
+        except Exception as err:
+            require_model_access(err)
             notes.append("Search model/tool routing failed; only successful calls are counted.")
         if not calls: notes.append("The model did not produce a valid search call in this round.")
         old=[Posting.model_validate(p) for p in s.get("postings",[])]
@@ -277,6 +294,7 @@ def build_graph(model, jobs, checkpointer=None):
                         classified.add(item.id)
                         if item.relevant: tags[item.id]=item.skills
             except Exception as e:
+                require_model_access(e)
                 code=getattr(e,"code",None)
                 retry_smaller=isinstance(e, ValueError) or type(e).__name__ in {
                     "LengthFinishReasonError","OutputParserException","ValidationError"
