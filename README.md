@@ -1,6 +1,8 @@
 # Talent Market Scout
 
-A Python CLI that turns a hiring request into an evidence-indexed JSON and Markdown brief. It uses a LangGraph StateGraph, LangChain tool calling, a jobs API and Pydantic schemas. This project has no live deployment.
+A Python CLI that turns a hiring request into an evidence-indexed JSON and Markdown brief. It uses a LangGraph StateGraph, LangChain tool calling, a jobs API and Pydantic schemas.
+
+**[Open the live Streamlit app](https://talent-market-scout021.streamlit.app/).** Choose Sample data to try the workflow or Live job postings with a reviewer code.
 
 ## Quick start (Windows, Python 3.12)
 
